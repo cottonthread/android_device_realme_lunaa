@@ -14,6 +14,8 @@ $(call inherit-product, device/realme/lunaa/device.mk)
 
 # Inherit some common Lineage stuff.
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
+# Integrate the arm64 MindTheGapps product without enabling partner GMS.
+$(call inherit-product, vendor/gapps/arm64/arm64-vendor.mk)
 
 PRODUCT_NAME := lineage_lunaa
 PRODUCT_DEVICE := lunaa
